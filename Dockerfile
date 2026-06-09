@@ -1,2 +1,3 @@
 FROM diygod/rsshub:chromium-bundled
-RUN npx playwright install chromium
+WORKDIR /app
+RUN ./node_modules/.bin/playwright install chromium
